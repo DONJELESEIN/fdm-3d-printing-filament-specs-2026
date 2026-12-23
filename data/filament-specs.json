@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2026.1",
+  "source": "https://printcostmath.com/",
+  "updatedAt": "2026-12-23",
+  "filaments": [
+    {
+      "material": "PLA",
+      "densityGCm3": 1.24,
+      "nozzleTempC": "195-220",
+      "bedTempC": "55-60",
+      "avgSpoolUsdPerKg": 20,
+      "enclosureRequired": false
+    },
+    {
+      "material": "PETG",
+      "densityGCm3": 1.27,
+      "nozzleTempC": "230-250",
+      "bedTempC": "70-80",
+      "avgSpoolUsdPerKg": 22,
+      "enclosureRequired": false
+    },
+    {
+      "material": "ABS",
+      "densityGCm3": 1.04,
+      "nozzleTempC": "240-265",
+      "bedTempC": "95-110",
+      "avgSpoolUsdPerKg": 24,
+      "enclosureRequired": true
+    },
+    {
+      "material": "ASA",
+      "densityGCm3": 1.07,
+      "nozzleTempC": "245-265",
+      "bedTempC": "95-110",
+      "avgSpoolUsdPerKg": 29,
+      "enclosureRequired": true
+    },
+    {
+      "material": "TPU 95A",
+      "densityGCm3": 1.21,
+      "nozzleTempC": "215-235",
+      "bedTempC": "40-50",
+      "avgSpoolUsdPerKg": 32,
+      "enclosureRequired": false
+    },
+    {
+      "material": "PA-CF (Nylon Carbon)",
+      "densityGCm3": 1.18,
+      "nozzleTempC": "270-300",
+      "bedTempC": "80-100",
+      "avgSpoolUsdPerKg": 68,
+      "enclosureRequired": true
+    }
+  ]
+}
