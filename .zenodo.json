@@ -1,0 +1,34 @@
+{
+  "title": "FDM 3D Printing Filament & Material Specifications Dataset (2026)",
+  "description": "CC0-1.0 open-data 2026 reference dataset of FDM 3D printing filament densities, nozzle/bed thermal profiles, typical spool pricing, and electricity consumption profiles in JSON and CSV. Companion dataset for PrintCostMath (https://printcostmath.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "3d-printing",
+    "fdm",
+    "filament",
+    "materials",
+    "manufacturing",
+    "open-data",
+    "dataset",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://printcostmath.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://printcostmath.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
